@@ -1,0 +1,12 @@
+Welcome to the rusting wiki!
+
+Since my brain is also rusting, I am trying some rust programming.
+
+Challenges March 2024
+
+The borrow checker is hateful, with its grim determination to control the ownership and access to every object.
+
+I never cease to be astonished when it allows a function I call, to throw my variables away, just because they were provided as parameters.
+
+I had hoped that this tight grained control might make shared state simpler but still it seems I need a mutex.
+
