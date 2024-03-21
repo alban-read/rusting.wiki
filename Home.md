@@ -13,3 +13,15 @@ I never cease to be astonished when it allows a function I call, to throw my var
 
 I had hoped that this tight grained control might make shared state simpler but still it seems I need a mutex.
 
+## **Great features**
+
+I like that functions can be nested, and they don't have access to the variables declared in the containing function.
+
+You can also create closures that share variables, but it is nice to see both supported.
+
+
+
+
+
+
+
